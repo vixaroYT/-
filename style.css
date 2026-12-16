@@ -1,0 +1,45 @@
+.footer {
+    background-color: #424242;
+    color: #F0F8FF;
+    padding: 40px;
+    
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1600px;
+    margin: auto;
+}
+
+.logo img {
+    width: 180px;
+    border-radius: 100px;
+}
+
+.description {
+    width: 50%;
+}
+
+.description h3 {
+    font-size: 22px;
+}
+
+.description p {
+    color: #aaa;
+    line-height: 2;
+}
+
+.footer hr {
+    border: 0;
+    border-top: 1px solid #191A23;
+    margin-top: 30px;
+}
+
+.copyright {
+    text-align: center;
+    color: #F0F8FF;
+    font-size: 13px;
+    margin-top: 20px;
+}
